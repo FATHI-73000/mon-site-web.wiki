@@ -39,4 +39,43 @@ Compétences
 - Modifier un élément du DOM
 - Sélectionner un élément du DoM
 - [cc] Programmer avec des variables
+Formulaire dynamique (0,5 jour):
+Compétences
+Contrôler un formulaire
+- Réaliser une interface graphique dynamique
+- Réagir à des événements utilisateurs
+- [cc] Programmer une fonction et l'appeler
+Création de la Galerie (1 jour): 
+Compétences:
+- [cc] Programmer une boucle
+- [cc] Programmer avec des tableaux
+- Réagir à des événements utilisateurs
+- Programmer avec des objets
+Réaliser une interface graphique dynamique
+Ajout d’image (0,5 jour):
+Compétences:
+- Contrôler un formulaire
+- Réagir à des événements utilisateurs
+- Modifier un élément du DOM
+Effacer un post/article et une
+
+image (0,5 jour):
+Compétences:
+- [cc] Programmer avec des variables
+- [cc] Programmer une condition
+- [cc] Passer des paramètres à une fonction
+- [cc] Programmer une fonction et l'appeler
+- Modifier un élément du DOM
+- Réagir à des évènements utilisateurs
+- Réaliser une interface graphique dynamique
+
+Créer une pub (0,5 jour):
+Compétences:
+- Sélectionner un élément du DoM
+- Réaliser une interface graphique dynamique
+
+Intégration des jeux (0,5 jour):
+Productions et livrables attendus
+● Votre dépôt github de votre projet mis à jour.
+● Votre site mis en ligne sur Netlify
 
